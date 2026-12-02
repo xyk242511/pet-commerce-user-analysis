@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>宠物电商用户价值分析</title>
+<style>
+  :root{--ink:#172e37;--muted:#526773;--teal:#087f75;--paper:#f5f7f4;--line:#dce7e4;--white:#fff}
+  *{box-sizing:border-box}
+  html{scroll-padding-top:1rem}
+  body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
+  .frame{width:min(1100px,calc(100% - 48px));margin:auto}
+  header{background:#15353a;color:#fff;padding:3.4rem 0 3.1rem;border-top:.38rem solid #8fc9bc}
+  header p{margin:0;color:#baeadc;font-weight:600;font-size:.91rem;letter-spacing:.04em}
+  h1{margin:.45rem 0 0;font-size:clamp(1.95rem,5vw,3.5rem);line-height:1.28;letter-spacing:-.035em}
+  nav{display:flex;gap:.55rem 1.6rem;flex-wrap:wrap;padding:1.05rem 0;border-bottom:1px solid var(--line)}
+  nav a{color:#305b59;text-decoration:none;font-weight:650;font-size:.9rem}
+  nav a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.24em}
+  main{padding:1.35rem 0 2.3rem}
+  section{margin-bottom:1.3rem;padding:clamp(1rem,3vw,2rem);border:1px solid var(--line);border-radius:16px;background:var(--white);break-inside:avoid}
+  h2{margin:0 0 .45rem;font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.3}
+  section > p{max-width:75ch;margin:.45rem 0 1rem;color:var(--muted)}
+  .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1.15rem 0}
+  .kpis div{padding:.85rem 1rem;background:#f3f7f5;border-radius:9px;border:1px solid #e4edeb}
+  .kpis div:first-child{background:#e4f2ee;border-color:#cce8df}
+  .kpis dt{font-size:.84rem;color:#3b5b59}
+  .kpis dd{margin:.1rem 0 0;font-size:clamp(1.15rem,2.1vw,1.8rem);font-weight:750;font-variant-numeric:tabular-nums;line-height:1.4;overflow-wrap:anywhere}
+  .charts{display:grid;gap:1rem;margin:1.15rem 0}
+  .charts-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  figure{margin:0;max-width:800px;overflow:hidden;border:1px solid var(--line);border-radius:10px}
+  img{display:block;width:100%;height:auto}
+  .table-wrap{overflow-x:auto;margin-top:.9rem;border:1px solid var(--line);border-radius:9px}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.91rem}
+  th,td{padding:.68rem .86rem;text-align:right;white-space:nowrap}
+  th:first-child{text-align:left}
+  thead{background:#f0f6f4;color:#365959}
+  tbody th{font-weight:600}
+  tbody tr:nth-child(even){background:#fafcfb}
+  tbody tr+tr{border-top:1px solid #eaf0ed}
+  footer{color:var(--muted);font-size:.86rem;padding:.1rem .2rem}
+  @media(max-width:680px){
+    .frame{width:calc(100% - 24px)}
+    header{padding:2rem 0}
+    .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .kpis div{padding:.65rem}
+    .charts-2{grid-template-columns:1fr}
+    th,td{padding:.55rem}
+  }
+  @media print{
+    body{background:#fff}
+    .frame{width:100%}
+    header{padding:1.1rem 0;background:#fff;color:var(--ink);border-color:var(--teal)}
+    header p{color:var(--teal)}
+    nav{display:none}
+    section{padding:1rem}
+  }
+</style>
+</head>
+<body>
+<header><div class="frame"><p>$period ｜ 模拟数据</p><h1>宠物电商用户价值分析</h1></div></header>
+<div class="frame">
+<nav aria-label="报告目录">$nav</nav>
+<main>
+<section aria-labelledby="overview"><h2 id="overview">核心指标</h2><dl class="kpis">$cards</dl><p>$order_note</p></section>
+$sections
+<footer>$scope_note</footer>
+</main>
+</div>
+</body>
+</html>
